@@ -14,8 +14,9 @@ Project Data Analitik – Prodi Teknologi Informasi, FST UIN Ar-Raniry.
 ## Sumber Data
 - **Gempa:** USGS Earthquake Catalog (M ≥ 4,0, wilayah Indonesia, 1 Juni – 30 November 2026).
 - **Cuaca:** Open-Meteo Archive API, harian untuk 12 kota (suhu maks/min, hujan, angin maks).
-- Tanggal pengambilan:1 Juni sampai 29 November 2026. 
-## Kamus Data (ringkas)
+- Tanggal pengambilan: 1 Juni sampai 29 November 2026.
+  
+## Kamus Data 
 - `clean_gempa.csv`: waktu, bulan, latitude, longitude, depth (km), mag, magType, place, kota_terdekat, kat_kedalaman
 - `clean_cuaca.csv`: kota, tanggal, suhu_max, suhu_min, suhu_rata (°C), hujan_mm, angin_max (km/jam), bulan, lat, lon
 
